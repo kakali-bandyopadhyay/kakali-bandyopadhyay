@@ -16,7 +16,7 @@ All pre-registrations and results: [research page](https://kakali-bandyopadhyay.
 - [Private-credit allocation engine](https://github.com/kakali-bandyopadhyay/private-credit-allocation-engine): eligibility, sizing, maker-checker approval and a full audit trail.
 - [PE value-creation model](https://github.com/kakali-bandyopadhyay/pe-value-creation-model): entry-to-exit returns model, independently recomputed in Python.
 
-**Quant and risk **
+**Quant and risk**
 
 - [Margin and financing lab](https://github.com/kakali-bandyopadhyay/margin-and-financing-lab): prime-broker allocation by linear programme, PM margin attribution, a liquidity stress test and margin rates calibrated to public-market proxies with a walk-forward backtest – pre-registered, with a model document.
 - [Credit risk lab](https://github.com/kakali-bandyopadhyay/credit-risk-lab): CDS curves, VaR/ES with a backtest, limit checks and a CLO waterfall in Java, with an AI agent that explains breaches for human approval.
