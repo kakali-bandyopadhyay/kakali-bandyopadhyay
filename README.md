@@ -4,7 +4,7 @@ Applied ML and GenAI for investment and markets users: time-based evaluation, fa
 
 ## Research
 
-- [claim-standing](https://github.com/kakali-bandyopadhyay/claim-standing): looks up whether a research claim still stands, and refuses one that was withdrawn even though the study behind it is sound. Early demo: three claims from one study.
+- [Claim-standing](https://github.com/kakali-bandyopadhyay/claim-standing): looks up whether a research claim still stands, and refuses one that was withdrawn even though the study behind it is sound. Early demo: three claims from one study.
 - [Time-series momentum across 18 ETFs](https://github.com/kakali-bandyopadhyay/tsmom-panel-study): pre-registered on [OSF](https://doi.org/10.17605/OSF.IO/W86XT). Sharpe +0.53, 95% interval 0.04 to 1.05; the planned exclusion claim was withdrawn, with the reasons published.
 
 All pre-registrations and results: [research page](https://kakali-bandyopadhyay.github.io/research/)
